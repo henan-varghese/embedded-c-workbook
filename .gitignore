@@ -1,0 +1,12 @@
+# Executables
+calculator
+string_utilities
+
+# Object files
+*.o
+
+# VS Code
+.vscode/
+
+# Swap files
+*.swp
